@@ -18,7 +18,7 @@ export async function POST(req) {
   try {
     const prompt = `
     Based on these pantry items: ${pantryItems.join(", ")}, 
-    generate a shopping list with a budget of ${budget} to make a healthy meal in following format: 
+    generate a shopping list with a budget of ${budget} to make a healthy meal in the following JSON format: 
     {
       "items": [
         {

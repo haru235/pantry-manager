@@ -19,7 +19,7 @@ export async function POST(req) {
   try {
     let prompt = `
     Following are pantry items: ${ingredients.join(', ')}. 
-    Give me a recipe suggestion in following format: 
+    Give me a recipe suggestion in the following JSON format: 
     {
       "title": str,
       "servingSize": str,
